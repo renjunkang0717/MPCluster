@@ -1,0 +1,1 @@
+Due to the large size of the maccdc file, only a part of the pcap is provided here. For details, please visit the official website to download.

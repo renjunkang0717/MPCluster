@@ -1,0 +1,18 @@
+MPCluster/
+├──original data/                    
+│   ├── AIS/          
+│   │   ├── AIS_bit  #The original AIS data we received
+│   │   └── .ipynb    # The relevant code for extracting AIS data
+│   └── Internet data/                 
+│   │   ├── maccdc  #The initially processed maccdc data
+│   │   └── MACCDC 2012.zip    # The compressed package of MACCDC raw data downloaded from the Internet
+│   │   └── pcap_to_csv.ipynb    # The relevant code for extracting AIS data
+│   └── ICS data/                 #Industrial control system protocol data
+├── code/                   
+│   ├── Dataset1/              
+│   ├── Dataset2/         
+│   └── MPCluster_dataset1.py            # The code on dataset 1
+│   └── MPCluster_dataset2.py            # The code on dataset 1
+│   └──  saved_model/              
+├── requirements.txt         # Python依赖包
+└── README.md               
