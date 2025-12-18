@@ -335,8 +335,6 @@ if __name__ == "__main__":
         dns_success).reset_index(drop=True).iloc[:, :byte_num + 1]
     df_7 = pd.read_csv(r'Dataset 2\icmp3_payloads.csv', dtype=str).sample(
         icmp_request).reset_index(drop=True).iloc[:, :byte_num + 1]
-    # df_8 = pd.read_csv(r'D:\study\数据\maccdc2012\maccdc测试数据\NBNS\nbns_payloads1.csv', dtype=str).sample(
-    #     nbns_payloads).reset_index(drop=True).iloc[:, :byte_num + 1]
 
     df_0_16 = pd.concat([df_1, df_2, df_3, df_4, df_5, df_6, df_7], axis=0, ignore_index=True)
     df_0 = restore_from_hex_data(df_0_16)
